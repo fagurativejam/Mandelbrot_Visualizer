@@ -1,0 +1,7 @@
+
+func mandlebrotEquation(n):
+    if n == 0, return 0
+    Iterative function, so z1 = z0^2 + c
+    C = x + y coords times i (imaginary number)
+    C is constant, so hardcode it
+
